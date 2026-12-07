@@ -2,6 +2,14 @@
 
 This file is auto-generated from daily discussion notes.
 
+## 2026-12
+_1 notes. Highlights: Today's batch is dominated by time-series forecasting, but the more interesting thread is a shift in *what* gets forecas_
+
+### Week 2026-W50
+_1 notes. Highlights: Today's batch is dominated by time-series forecasting, but the more interesting thread is a shift in *what* gets forecas_
+
+- [2026-12-07](/discussions/daily/2026-12-07) — Today's batch is dominated by time-series forecasting, but the more interesting thread is a shift in *what* gets forecas
+
 ## 2026-11
 _2 notes. Highlights: Today's batch spans spatio-temporal filtering, tropical cyclones, plasma physics, cosmology, and building control, but s; Today's batch spans finance, climate, epidemiology-adjacent ICU modelling, traffic, robotics, cloud operations, and quan_
 
