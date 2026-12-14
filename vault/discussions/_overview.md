@@ -3,7 +3,12 @@
 This file is auto-generated from daily discussion notes.
 
 ## 2026-12
-_1 notes. Highlights: Today's batch is dominated by time-series forecasting, but the more interesting thread is a shift in *what* gets forecas_
+_2 notes. Highlights: Today's batch spans clinical prediction, quantum simulation, astrophysics, hydrology, and LLM serving, but three threads; Today's batch is dominated by time-series forecasting, but the more interesting thread is a shift in *what* gets forecas_
+
+### Week 2026-W51
+_1 notes. Highlights: Today's batch spans clinical prediction, quantum simulation, astrophysics, hydrology, and LLM serving, but three threads_
+
+- [2026-12-14](/discussions/daily/2026-12-14) — Today's batch spans clinical prediction, quantum simulation, astrophysics, hydrology, and LLM serving, but three threads
 
 ### Week 2026-W50
 _1 notes. Highlights: Today's batch is dominated by time-series forecasting, but the more interesting thread is a shift in *what* gets forecas_
